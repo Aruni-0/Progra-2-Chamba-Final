@@ -397,6 +397,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tanque (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6166971165285287238, guid: 91cc3369606a2484fb9e187885428eb4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3311,6 +3315,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemigo (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4128267459327243002, guid: 2d21f966e440c5e409aefe9e1baa1a3d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5386091891358334292, guid: 2d21f966e440c5e409aefe9e1baa1a3d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.601569
@@ -3964,8 +3972,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControladorGeneral
   faseActual: 1
-  tiempoDeCambio: 30
-  spawner: {fileID: 1803260917}
+  tiempoDeCambio: 2
+  spawner: {fileID: 0}
 --- !u!114 &1803260917
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3978,27 +3986,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ff1cf682c2b25e409b59d8b7f8c4745, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OleadasControlador
-  jugador: {fileID: 196200642}
+  jugador: {fileID: 0}
   spawners:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   datos:
-  - {fileID: 11400000, guid: 5e07d845bb3a8554b924280939ac599e, type: 2}
-  - {fileID: 11400000, guid: b00892ccfaaf15d4b992e07e868814ec, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   spawneando: 0
-  enemigos:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  enemigos: []
 --- !u!1 &1815889488
 GameObject:
   m_ObjectHideFlags: 0

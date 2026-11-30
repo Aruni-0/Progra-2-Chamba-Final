@@ -10,17 +10,17 @@ public class ControladorGeneral : MonoBehaviour
 
     private void Start()
     {
-        faseActual = FaseDia.Noche;
+        faseActual = FaseDia.Dia;
         StartCoroutine(CambioCiclo());
     }
 
-    private IEnumerator CambioCiclo()
+    IEnumerator CambioCiclo()
     {
         if (faseActual == FaseDia.Dia)
         {
             faseActual = FaseDia.Noche;
             Debug.Log("Ahora es de noche");
-            StartCoroutine(spawner.SpawnOleada());
+            //StartCoroutine(spawner.SpawnOleada());
         }
         else if (faseActual == FaseDia.Noche)
         {
