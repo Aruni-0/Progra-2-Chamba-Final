@@ -399,7 +399,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6166971165285287238, guid: 91cc3369606a2484fb9e187885428eb4, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3317,11 +3317,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4128267459327243002, guid: 2d21f966e440c5e409aefe9e1baa1a3d, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5386091891358334292, guid: 2d21f966e440c5e409aefe9e1baa1a3d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.601569
+      value: 7.66
       objectReference: {fileID: 0}
     - target: {fileID: 5386091891358334292, guid: 2d21f966e440c5e409aefe9e1baa1a3d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3877,7 +3877,7 @@ GameObject:
   - component: {fileID: 1803260916}
   - component: {fileID: 1803260917}
   m_Layer: 0
-  m_Name: CONTROLADOR
+  m_Name: OMNISSIAH
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3993,9 +3993,9 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   datos:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 42fb364c037be1a40bcf13d2bb287a02, type: 2}
+  - {fileID: 11400000, guid: 5e07d845bb3a8554b924280939ac599e, type: 2}
+  - {fileID: 11400000, guid: b00892ccfaaf15d4b992e07e868814ec, type: 2}
   spawneando: 0
   enemigos: []
 --- !u!1 &1815889488

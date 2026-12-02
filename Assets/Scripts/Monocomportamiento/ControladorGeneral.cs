@@ -20,13 +20,13 @@ public class ControladorGeneral : MonoBehaviour
         {
             faseActual = FaseDia.Noche;
             Debug.Log("Ahora es de noche");
-            //StartCoroutine(spawner.SpawnOleada());
+            StartCoroutine(spawner.SpawnOleada());
         }
         else if (faseActual == FaseDia.Noche)
         {
             faseActual = FaseDia.Dia;
             Debug.Log("Ahora es de dia");
-            spawner.SpawnEsporadico();
+            //spawner.SpawnEsporadico();
         }
         yield return new WaitForSeconds(tiempoDeCambio);
 

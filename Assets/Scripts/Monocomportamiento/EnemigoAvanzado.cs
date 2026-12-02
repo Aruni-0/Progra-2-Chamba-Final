@@ -50,7 +50,7 @@ public class EnemigoAvanzado : MonoBehaviour, IDañables
             maquinita.CambiarEstado(estadoIdle);
         }
 
-        if(maquinita.estadoActual != estadoAtaque && Physics.CheckSphere(transform.position, rangoAtaque, capaJugador))
+        if (maquinita.estadoActual != estadoAtaque && Physics.CheckSphere(transform.position, rangoAtaque, capaJugador))
         {
             maquinita.CambiarEstado(estadoAtaque);
         }
@@ -66,6 +66,6 @@ public class EnemigoAvanzado : MonoBehaviour, IDañables
 
     public void Palmarla()
     {
-
+        Destroy(gameObject);
     }
 }
